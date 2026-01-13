@@ -1,0 +1,2 @@
+# gender-determine
+jinsni aniqlash 
